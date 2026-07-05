@@ -6,7 +6,10 @@ NomadPulse is a premium minimalist and monochrome productivity dashboard designe
 
 ## 🖤 Visual Concept (Stealth / Monochrome)
 NomadPulse moves away from vibrant, complex Material 3 color schemes, adopting a **Premium Cyber-Stealth** architecture instead.
-* **Background:** Pure Black (`#0A0A0A`) with Matte Black (`#121212`) grid elements.
+* **Background:** Pure Black (`#0A0A0A`) with Matte Black (`#121212`) grid elements.<img width="1179" height="2556" alt="Simulator Screenshot - iPhone 16 - 2026-07-05 at 12 17 15" src="https://github.com/user-attachments/assets/9a4592f2-8a25-4f69-9d36-6a3c158081e1" />
+<img width="1179" height="2556" alt="Simulator Screenshot - iPhone 16 - 2026-07-05 at 12 17 09" src="https://github.com/user-attachments/assets/3697ecf8-6c48-4cdd-aafb-c4e68fed4f31" />
+<img width="1179" height="2556" alt="Simulator Screenshot - iPhone 16 - 2026-07-05 at 12 17 12" src="https://github.com/user-attachments/assets/16604f9b-a5fd-4b88-a43a-a78e6b62c704" />
+
 * **Accents:** Pure White (`Colors.white`) and minimalist silver-gray tones.
 * **Typography:** Industrial, caps-locked headers with wide `letterSpacing` values for a high-end terminal aesthetic.
 
